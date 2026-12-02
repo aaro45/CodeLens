@@ -14,12 +14,12 @@ const Navbar = () => {
   };
 
   return (
-    <nav className="flex items-center justify-between border-b border-[#344763] px-4 py-4 sm:px-8">
-      <h1 className="flex items-center gap-2 text-xl font-bold tracking-tight text-[#f4ede0]"><span className="rounded-lg bg-[#ff6b58] p-1.5 text-[#14213d]"><Code2 size={21} /></span>CodeLens</h1>
+    <nav className="flex items-center justify-between border-b border-[#292d23] px-4 py-4 sm:px-8">
+      <h1 className="flex items-center gap-2 text-xl font-bold tracking-tight text-white"><span className="rounded-lg bg-[#c6f432] p-1.5 text-[#0b0b0c]"><Code2 size={21} /></span>CodeLens</h1>
 
       <div className="flex items-center gap-4">
         {user && (
-          <span className="hidden text-[#e3dcd2] sm:inline">
+          <span className="hidden text-zinc-300 sm:inline">
             Hi, <span className="font-semibold">{user.name}</span>
           </span>
         )}
@@ -27,14 +27,14 @@ const Navbar = () => {
         {token ? (
           <button
             onClick={handleLogout}
-            className="rounded-lg border border-[#415471] px-4 py-2 text-[#f4ede0] transition hover:border-[#ff6b58] hover:text-[#ff6b58]"
+            className="rounded-lg border border-[#363b2e] px-4 py-2 text-white transition hover:border-[#c6f432] hover:text-[#c6f432]"
           >
             Logout
           </button>
         ) : (
           <button
             onClick={() => navigate("/login")}
-            className="rounded-lg bg-[#ff6b58] px-4 py-2 font-semibold text-[#14213d] transition hover:bg-[#ff8c79]"
+            className="rounded-lg bg-[#c6f432] px-4 py-2 font-semibold text-[#0b0b0c] transition hover:bg-[#d8ff67]"
           >
             Login
           </button>

@@ -18,7 +18,7 @@ const Home = () => {
     useState<Comparison | null>(null);
 
   return (
-    <main className="codelens-dashboard min-h-screen bg-[#14213d] pb-12">
+    <main className="codelens-dashboard min-h-screen bg-[#0b0b0c] pb-12">
       <Navbar />
       <Hero />
 

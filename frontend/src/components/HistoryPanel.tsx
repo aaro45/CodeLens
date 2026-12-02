@@ -44,16 +44,16 @@ const HistoryPanel = ({
   };
 
   return (
-    <div className="rounded-2xl border border-[#344763] bg-[#1b2b49] p-5 shadow-xl">
+    <div className="rounded-2xl border border-[#292d23] bg-[#141510] p-5 shadow-xl">
       <div className="mb-5 flex items-center gap-2">
-        <History className="text-[#ff6b58]" size={22} />
-        <h2 className="text-xl font-bold text-[#f4ede0]">Comparison History</h2>
+        <History className="text-[#c6f432]" size={22} />
+        <h2 className="text-xl font-bold text-white">Comparison History</h2>
       </div>
 
       {history.length === 0 ? (
         <div className="py-10 text-center">
-          <Code2 size={48} className="mx-auto mb-3 text-[#8191ac]" />
-          <p className="text-[#b9c3d3]">No comparisons yet.</p>
+          <Code2 size={48} className="mx-auto mb-3 text-zinc-600" />
+          <p className="text-zinc-400">No comparisons yet.</p>
         </div>
       ) : (
         <div className="space-y-3">
@@ -61,10 +61,10 @@ const HistoryPanel = ({
             <div
               key={item._id}
               onClick={() => onSelect(item)}
-              className="cursor-pointer rounded-xl border border-[#415471] bg-[#233553] p-4 transition-all duration-200 hover:border-[#ff6b58] hover:scale-[1.02]"
+              className="cursor-pointer rounded-xl border border-[#363b2e] bg-[#1d1f18] p-4 transition-all duration-200 hover:border-[#c6f432] hover:scale-[1.02]"
             >
               <div className="flex items-center justify-between">
-                <span className="rounded-full bg-[#ff6b58]/15 px-3 py-1 text-xs font-semibold text-[#ffb2a6]">
+                <span className="rounded-full bg-[#c6f432]/15 px-3 py-1 text-xs font-semibold text-[#d9f98b]">
                   {item.language}
                 </span>
 
@@ -76,7 +76,7 @@ const HistoryPanel = ({
                 </button>
               </div>
 
-              <div className="mt-3 flex items-center gap-2 text-sm text-[#b9c3d3]">
+              <div className="mt-3 flex items-center gap-2 text-sm text-zinc-400">
                 <Clock size={14} />
                 {new Date(item.createdAt).toLocaleString()}
               </div>

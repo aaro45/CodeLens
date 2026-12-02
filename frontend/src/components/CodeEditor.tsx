@@ -9,8 +9,8 @@ interface CodeEditorProps {
 
 const CodeEditor = ({ title, code, setCode, language }: CodeEditorProps) => {
   return (
-    <div className="min-w-0 flex-1 overflow-hidden rounded-xl border border-[#415471] bg-[#1b2b49]">
-      <h2 className="border-b border-[#415471] px-4 py-3 text-sm font-semibold text-[#f4ede0]">{title}</h2>
+    <div className="min-w-0 flex-1 overflow-hidden rounded-xl border border-[#363b2e] bg-[#141510]">
+      <h2 className="border-b border-[#363b2e] px-4 py-3 text-sm font-semibold text-white">{title}</h2>
 
       <Editor
         height="500px"
