@@ -44,9 +44,9 @@ const HistoryPanel = ({
   };
 
   return (
-    <div className="rounded-2xl border border-zinc-800 bg-zinc-900 p-5 shadow-xl">
+    <div className="rounded-2xl border border-[#292d23] bg-[#141510] p-5 shadow-xl">
       <div className="mb-5 flex items-center gap-2">
-        <History className="text-violet-400" size={22} />
+        <History className="text-[#c6f432]" size={22} />
         <h2 className="text-xl font-bold text-white">Comparison History</h2>
       </div>
 
@@ -61,10 +61,10 @@ const HistoryPanel = ({
             <div
               key={item._id}
               onClick={() => onSelect(item)}
-              className="cursor-pointer rounded-xl border border-zinc-700 bg-zinc-800 p-4 transition-all duration-200 hover:border-violet-500 hover:scale-[1.02]"
+              className="cursor-pointer rounded-xl border border-[#363b2e] bg-[#1d1f18] p-4 transition-all duration-200 hover:border-[#c6f432] hover:scale-[1.02]"
             >
               <div className="flex items-center justify-between">
-                <span className="rounded-full bg-violet-600/20 px-3 py-1 text-xs font-semibold text-violet-300">
+                <span className="rounded-full bg-[#c6f432]/15 px-3 py-1 text-xs font-semibold text-[#d9f98b]">
                   {item.language}
                 </span>
 

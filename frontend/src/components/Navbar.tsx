@@ -1,3 +1,4 @@
+import { Code2 } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 
 const Navbar = () => {
@@ -13,12 +14,12 @@ const Navbar = () => {
   };
 
   return (
-    <nav className="flex items-center justify-between border-b border-zinc-800 px-8 py-5">
-      <h1 className="text-2xl font-bold text-white">CodeLens</h1>
+    <nav className="flex items-center justify-between border-b border-[#292d23] px-4 py-4 sm:px-8">
+      <h1 className="flex items-center gap-2 text-xl font-bold tracking-tight text-white"><span className="rounded-lg bg-[#c6f432] p-1.5 text-[#0b0b0c]"><Code2 size={21} /></span>CodeLens</h1>
 
       <div className="flex items-center gap-4">
         {user && (
-          <span className="text-zinc-300">
+          <span className="hidden text-zinc-300 sm:inline">
             Hi, <span className="font-semibold">{user.name}</span>
           </span>
         )}
@@ -26,14 +27,14 @@ const Navbar = () => {
         {token ? (
           <button
             onClick={handleLogout}
-            className="rounded-lg bg-red-600 px-4 py-2 text-white transition hover:bg-red-700"
+            className="rounded-lg border border-[#363b2e] px-4 py-2 text-white transition hover:border-[#c6f432] hover:text-[#c6f432]"
           >
             Logout
           </button>
         ) : (
           <button
             onClick={() => navigate("/login")}
-            className="rounded-lg bg-violet-600 px-4 py-2 text-white transition hover:bg-violet-700"
+            className="rounded-lg bg-[#c6f432] px-4 py-2 font-semibold text-[#0b0b0c] transition hover:bg-[#d8ff67]"
           >
             Login
           </button>

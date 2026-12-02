@@ -1,1 +1,16 @@
 @import "tailwindcss";
+
+.codelens-dashboard {
+  color-scheme: dark;
+}
+
+.codelens-hero-glow {
+  background:
+    radial-gradient(ellipse at 50% 100%, #c6f43222 0%, transparent 61%),
+    radial-gradient(ellipse at 50% 38%, #c6f4320d 0%, transparent 65%);
+}
+
+.codelens-dashboard :is(button, input, select):focus-visible {
+  outline: 2px solid #c6f432;
+  outline-offset: 3px;
+}

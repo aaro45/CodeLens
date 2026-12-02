@@ -18,16 +18,16 @@ const Home = () => {
     useState<Comparison | null>(null);
 
   return (
-    <main className="min-h-screen bg-zinc-950">
+    <main className="codelens-dashboard min-h-screen bg-[#0b0b0c] pb-12">
       <Navbar />
       <Hero />
 
-      <div className="max-w-7xl mx-auto grid grid-cols-4 gap-6 px-6">
-        <div className="col-span-1">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 gap-6 px-4 md:px-6 lg:grid-cols-4">
+        <div className="lg:col-span-1">
           <HistoryPanel onSelect={setSelectedComparison} />
         </div>
 
-        <div className="col-span-3">
+        <div className="min-w-0 lg:col-span-3">
           <EditorSection selectedComparison={selectedComparison} />
         </div>
       </div>

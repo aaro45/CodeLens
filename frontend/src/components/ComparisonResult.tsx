@@ -18,11 +18,11 @@ const ComparisonResult = ({
   loading,
 }: ComparisonResultProps) => {
   return (
-    <div className="mt-10 rounded-2xl border border-zinc-800 bg-zinc-900 shadow-xl p-6">
+    <div className="mt-10 rounded-2xl border border-[#292d23] bg-[#141510] shadow-xl p-6">
       <h2 className="mb-6 text-3xl font-bold text-white">Comparison Result</h2>
 
       <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
-        <div className="rounded-xl border border-green-500/20 bg-zinc-800 p-5 transition hover:scale-105">
+        <div className="rounded-xl border border-green-500/20 bg-[#1d1f18] p-5 transition hover:scale-105">
           <div className="flex items-center gap-2 text-green-400">
             <Percent size={20} />
             <p className="text-sm">Similarity</p>
@@ -30,7 +30,7 @@ const ComparisonResult = ({
           <p className="mt-2 text-3xl font-bold text-white">{similarity}%</p>
         </div>
 
-        <div className="rounded-xl border border-emerald-500/20 bg-zinc-800 p-5 transition hover:scale-105">
+        <div className="rounded-xl border border-emerald-500/20 bg-[#1d1f18] p-5 transition hover:scale-105">
           <div className="flex items-center gap-2 text-emerald-400">
             <Plus size={20} />
             <p className="text-sm">Added</p>
@@ -38,7 +38,7 @@ const ComparisonResult = ({
           <p className="mt-2 text-3xl font-bold text-white">{added}</p>
         </div>
 
-        <div className="rounded-xl border border-red-500/20 bg-zinc-800 p-5 transition hover:scale-105">
+        <div className="rounded-xl border border-red-500/20 bg-[#1d1f18] p-5 transition hover:scale-105">
           <div className="flex items-center gap-2 text-red-400">
             <Minus size={20} />
             <p className="text-sm">Removed</p>
@@ -46,7 +46,7 @@ const ComparisonResult = ({
           <p className="mt-2 text-3xl font-bold text-white">{removed}</p>
         </div>
 
-        <div className="rounded-xl border border-yellow-500/20 bg-zinc-800 p-5 transition hover:scale-105">
+        <div className="rounded-xl border border-yellow-500/20 bg-[#1d1f18] p-5 transition hover:scale-105">
           <div className="flex items-center gap-2 text-yellow-400">
             <Pencil size={20} />
             <p className="text-sm">Modified</p>
@@ -55,15 +55,15 @@ const ComparisonResult = ({
         </div>
       </div>
 
-      <div className="mt-8 rounded-xl border border-zinc-700 bg-zinc-800 p-6">
+      <div className="mt-8 rounded-xl border border-[#363b2e] bg-[#1d1f18] p-6">
         <div className="mb-5 flex items-center gap-2">
-          <Sparkles className="text-blue-400" size={22} />
+          <Sparkles className="text-[#c6f432]" size={22} />
           <h3 className="text-xl font-semibold text-white">AI Code Review</h3>
         </div>
 
         {loading ? (
           <div className="flex flex-col items-center py-8">
-            <Loader2 className="mb-4 animate-spin text-blue-400" size={40} />
+            <Loader2 className="mb-4 animate-spin text-[#c6f432]" size={40} />
 
             <p className="text-lg font-semibold text-white">
               AI is reviewing your code...
@@ -80,7 +80,7 @@ const ComparisonResult = ({
             </p>
           </div>
         ) : (
-          <div className="rounded-xl border border-zinc-700 bg-zinc-900 p-6">
+          <div className="rounded-xl border border-[#363b2e] bg-[#141510] p-6">
             {analysis ? (
               <div className="space-y-4">
                 {analysis.split("\n").map((line, index) => {
@@ -99,7 +99,7 @@ const ComparisonResult = ({
                     return (
                       <h4
                         key={index}
-                        className="mt-4 border-l-4 border-violet-500 pl-3 text-lg font-semibold text-violet-300"
+                        className="mt-4 border-l-4 border-[#c6f432] pl-3 text-lg font-semibold text-[#d9f98b]"
                       >
                         {text}
                       </h4>
@@ -114,7 +114,7 @@ const ComparisonResult = ({
                     return (
                       <div
                         key={index}
-                        className="rounded-lg bg-zinc-800 p-3 text-gray-300"
+                        className="rounded-lg bg-[#1d1f18] p-3 text-gray-300"
                       >
                         {text}
                       </div>
@@ -131,7 +131,7 @@ const ComparisonResult = ({
             ) : (
               <div className="py-10 text-center text-zinc-500">
                 Click{" "}
-                <span className="font-semibold text-violet-400">
+                <span className="font-semibold text-[#c6f432]">
                   Compare Code
                 </span>{" "}
                 to generate an AI review.
