@@ -197,8 +197,8 @@ const EditorSection = ({ selectedComparison }: Props) => {
   };
   return (
     <section className="mx-auto max-w-7xl">
-      <div className="mb-8 rounded-xl border border-[#292d23] bg-[#141510] p-5">
-        <h2 className="mb-4 text-xl font-bold text-white">
+      <div className="mb-8 rounded-xl border border-[#344763] bg-[#1b2b49] p-5">
+        <h2 className="mb-4 text-xl font-bold text-[#f4ede0]">
           GitHub Pull Request
         </h2>
 
@@ -207,13 +207,13 @@ const EditorSection = ({ selectedComparison }: Props) => {
             value={prUrl}
             onChange={(e) => setPrUrl(e.target.value)}
             placeholder="https://github.com/owner/repo/pull/1"
-            className="min-w-0 flex-1 rounded-lg border border-[#363b2e] bg-[#0b0b0c] px-4 py-3 text-white"
+            className="min-w-0 flex-1 rounded-lg border border-[#415471] bg-[#14213d] px-4 py-3 text-[#f4ede0]"
           />
 
           <button
             onClick={handleFetchPR}
             disabled={loadingPR}
-            className="rounded-lg bg-[#c6f432] px-6 py-3 font-semibold text-[#0b0b0c] transition hover:bg-[#d8ff67] disabled:opacity-50"
+            className="rounded-lg bg-[#ff6b58] px-6 py-3 font-semibold text-[#14213d] transition hover:bg-[#ff8c79] disabled:opacity-50"
           >
             {loadingPR ? "Fetching..." : "Fetch PR"}
           </button>
@@ -223,7 +223,7 @@ const EditorSection = ({ selectedComparison }: Props) => {
         <select
           value={language}
           onChange={(e) => setLanguage(e.target.value)}
-          className="rounded-lg border border-[#363b2e] bg-[#141510] px-4 py-2 text-white"
+          className="rounded-lg border border-[#415471] bg-[#1b2b49] px-4 py-2 text-[#f4ede0]"
         >
           <option value="cpp">C++</option>
           <option value="java">Java</option>
@@ -247,15 +247,15 @@ const EditorSection = ({ selectedComparison }: Props) => {
         />
       </div>
       {githubFiles.length > 0 && (
-        <div className="mt-8 rounded-xl border border-[#292d23] bg-[#141510] p-5">
-          <h2 className="mb-4 text-xl font-bold text-white">Changed Files</h2>
+        <div className="mt-8 rounded-xl border border-[#344763] bg-[#1b2b49] p-5">
+          <h2 className="mb-4 text-xl font-bold text-[#f4ede0]">Changed Files</h2>
 
           <div className="space-y-2">
             {githubFiles.map((file) => (
               <button
                 key={file.filename}
                 onClick={() => openGithubFile(file)}
-                className="w-full rounded-lg border border-[#363b2e] bg-[#0b0b0c] p-3 text-left text-white transition hover:border-[#c6f432] hover:bg-[#1d1f18]"
+                className="w-full rounded-lg border border-[#415471] bg-[#14213d] p-3 text-left text-[#f4ede0] transition hover:border-[#ff6b58] hover:bg-[#233553]"
               >
                 📄 {file.filename}
               </button>
@@ -268,7 +268,7 @@ const EditorSection = ({ selectedComparison }: Props) => {
         <button
           onClick={handleCompare}
           disabled={loading}
-          className="group w-full sm:w-auto rounded-xl bg-[#c6f432] px-8 py-4 text-lg font-semibold text-[#0b0b0c] shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-[#d8ff67] hover:shadow-[#c6f432]/20 active:scale-95 disabled:cursor-not-allowed disabled:opacity-60"
+          className="group w-full sm:w-auto rounded-xl bg-[#ff6b58] px-8 py-4 text-lg font-semibold text-[#14213d] shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-[#ff8c79] hover:shadow-[#ff6b58]/20 active:scale-95 disabled:cursor-not-allowed disabled:opacity-60"
         >
           {loading ? (
             <span className="flex items-center justify-center gap-2">
@@ -301,7 +301,7 @@ const EditorSection = ({ selectedComparison }: Props) => {
         <button
           onClick={handleReviewPR}
           disabled={loading || githubFiles.length === 0}
-          className="rounded-xl border border-[#46522e] bg-[#1d1f18] px-8 py-4 text-lg font-semibold text-[#c6f432] transition hover:bg-[#292f1c] disabled:opacity-50"
+          className="rounded-xl border border-[#82545b] bg-[#233553] px-8 py-4 text-lg font-semibold text-[#ff6b58] transition hover:bg-[#38405a] disabled:opacity-50"
         >
           {loading ? "Reviewing..." : "Review Entire PR"}
         </button>
@@ -319,7 +319,7 @@ const EditorSection = ({ selectedComparison }: Props) => {
               modifiedCode,
             })
           }
-          className="rounded-xl border border-[#363b2e] bg-[#141510] px-8 py-4 text-lg font-semibold text-white transition hover:border-[#c6f432]"
+          className="rounded-xl border border-[#415471] bg-[#1b2b49] px-8 py-4 text-lg font-semibold text-[#f4ede0] transition hover:border-[#ff6b58]"
         >
           Export PDF
         </button>

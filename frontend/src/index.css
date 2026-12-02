@@ -6,11 +6,12 @@
 
 .codelens-hero-glow {
   background:
-    radial-gradient(ellipse at 50% 100%, #c6f43222 0%, transparent 61%),
-    radial-gradient(ellipse at 50% 38%, #c6f4320d 0%, transparent 65%);
+    radial-gradient(ellipse at 50% 100%, #ff6b5848 0%, transparent 59%),
+    radial-gradient(ellipse at 17% 40%, #7296e226 0%, transparent 65%),
+    radial-gradient(ellipse at 85% 15%, #0b152b 0%, transparent 72%);
 }
 
 .codelens-dashboard :is(button, input, select):focus-visible {
-  outline: 2px solid #c6f432;
+  outline: 2px solid #ff6b58;
   outline-offset: 3px;
 }
